@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop All | FreshBasket</title>
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">Fresh<span>Basket</span></a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html" style="color: #2d6a4f; font-weight: bold;">Shop</a></li>
+            <li><a href="deals.html">Deals</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+    </nav>
+
+    <div class="shop-container">
+        <aside class="sidebar">
+            <h3>Categories</h3>
+            <ul>
+                <li><input type="checkbox"> All Products</li>
+                <li><input type="checkbox"> Fruits & Vegetables</li>
+                <li><input type="checkbox"> Dairy & Eggs</li>
+                <li><input type="checkbox"> Beverages</li>
+                <li><input type="checkbox"> Snacks</li>
+                <li><input type="checkbox"> Bakery</li>
+            </ul>
+
+            <h3>Price Range</h3>
+            <input type="range" min="1" max="100" class="price-slider">
+            <p>Under $50</p>
+        </aside>
+
+        <main class="shop-content">
+            <div class="shop-header">
+                <h2>All Products</h2>
+                <select class="sort-dropdown">
+                    <option>Sort by: Newest</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                </select>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/150" alt="Banana">
+                    <h3>Fresh Bananas</h3>
+                    <p class="price">$1.20 / bundle</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/150" alt="Eggs">
+                    <h3>Free Range Eggs (12pk)</h3>
+                    <p class="price">$5.50</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/150" alt="Orange Juice">
+                    <h3>Pure Orange Juice</h3>
+                    <p class="price">$4.00</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/150" alt="Broccoli">
+                    <h3>Organic Broccoli</h3>
+                    <p class="price">$2.50</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>

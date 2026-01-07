@@ -1,0 +1,133 @@
+/* --- Professional Contact Page Styles --- */
+
+.contact-body {
+    background-color: #f4fcf9; /* Very light mint */
+}
+
+.contact-wrapper {
+    display: flex;
+    max-width: 1000px;
+    margin: 50px auto;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* Left Side - Green Info Box */
+.contact-info {
+    flex: 1;
+    background: linear-gradient(135deg, #2d6a4f, #52b788);
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-info h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.info-details {
+    margin: 30px 0;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.detail-item span {
+    font-size: 1.5rem;
+}
+
+.social-circles {
+    display: flex;
+    gap: 15px;
+}
+
+.circle {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.circle:hover {
+    background: white;
+    color: #2d6a4f;
+}
+
+/* Right Side - White Form Box */
+.contact-form {
+    flex: 1.5;
+    padding: 40px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.input-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.input-group input, 
+.input-group select, 
+.input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #edf2f4;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #52b788;
+}
+
+.send-btn {
+    background: #2d6a4f;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.send-btn:hover {
+    background: #1b4332;
+    box-shadow: 0 5px 15px rgba(45, 106, 79, 0.3);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .contact-wrapper {
+        flex-direction: column;
+        margin: 20px;
+    }
+}

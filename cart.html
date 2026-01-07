@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Fresh Cart | FreshBasket</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body class="cart-bg">
+
+    <nav class="navbar">
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">Fresh<span>Basket</span></a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="cart.html" class="active-link">🛒 Cart</a></li>
+        </ul>
+    </nav>
+
+    <div class="cart-wrapper">
+        <div class="cart-main">
+            <h2 class="cart-title">Your Grocery Basket (3 Items)</h2>
+            
+            <div class="item-row">
+                <img src="https://via.placeholder.com/100" alt="Apple">
+                <div class="item-info">
+                    <h4>Organic Gala Apples</h4>
+                    <p>Category: Fruits</p>
+                </div>
+                <div class="item-qty">
+                    <button class="qty-btn">-</button>
+                    <span>2</span>
+                    <button class="qty-btn">+</button>
+                </div>
+                <div class="item-price">$9.98</div>
+                <button class="remove-btn">×</button>
+            </div>
+
+            <div class="item-row">
+                <img src="https://via.placeholder.com/100" alt="Milk">
+                <div class="item-info">
+                    <h4>Whole Almond Milk</h4>
+                    <p>Category: Dairy</p>
+                </div>
+                <div class="item-qty">
+                    <button class="qty-btn">-</button>
+                    <span>1</span>
+                    <button class="qty-btn">+</button>
+                </div>
+                <div class="item-price">$4.50</div>
+                <button class="remove-btn">×</button>
+            </div>
+
+            <a href="shop.html" class="continue-shopping">← Continue Shopping</a>
+        </div>
+
+        <aside class="order-summary">
+            <h3>Order Summary</h3>
+            <div class="summary-line">
+                <span>Subtotal</span>
+                <span>$14.48</span>
+            </div>
+            <div class="summary-line">
+                <span>Shipping</span>
+                <span class="free-text">FREE</span>
+            </div>
+            
+            <div class="promo-box">
+                <input type="text" placeholder="Coupon Code">
+                <button>Apply</button>
+            </div>
+
+            <hr>
+            <div class="summary-line total-price">
+                <span>Total</span>
+                <span>$14.48</span>
+            </div>
+
+            <button class="checkout-now">Secure Checkout 🔒</button>
+            <p class="secure-text">100% Secure Payments</p>
+        </aside>
+    </div>
+
+</body>
+</html>

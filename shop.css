@@ -1,0 +1,72 @@
+/* --- Colorful Shop Page Styling --- */
+
+/* Background for the entire page */
+body {
+    background: linear-gradient(to bottom, #f0fff4, #ffffff);
+}
+
+/* Sidebar Styling - Mint & White */
+.sidebar {
+    flex: 1;
+    min-width: 250px;
+    background: hsl(326, 20%, 79%);
+    padding: 25px;
+    border-radius: 20px;
+    height: fit-content;
+    border: 2px solid #2ebd6c;
+    box-shadow: 10px 10px 0px #74c69d; /* Artistic "Pop" shadow */
+}
+
+.sidebar h3 {
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    color: #1b4332;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.sidebar ul li {
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+    color: #c32828;
+    font-weight: 500;
+}
+
+.sidebar ul li:hover {
+    background: #a3d706;
+    color: #0ec774;
+    transform: translateX(5px);
+}
+
+/* Shop Header - Bold & Bright */
+.shop-header h2 {
+    color: #19d380;
+    font-size: 2rem;
+    position: relative;
+    display: inline-block;
+}
+
+.shop-header h2::after {
+    content: '';
+    display: block;
+    width: 50%;
+    height: 4px;
+    background: #ffb703; /* Bright yellow underline */
+    border-radius: 10px;
+}
+
+.sort-dropdown {
+    border: 2px solid #74c69d;
+    color: #2d6a4f;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 10px;
+    background: white;
+    cursor: pointer;
+}
+
+/* Colorful Product Cards */
+.product-card {
+    background: white;
+}
